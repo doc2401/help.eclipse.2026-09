@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %bundleName
+Bundle-SymbolicName: org.eclipse.linuxtools.gcov.docs;singleton:=true
+Bundle-Version: 1.0.0.202609012016
+Bundle-Vendor: %provider
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help
+Automatic-Module-Name: org.eclipse.linuxtools.gcov.docs
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-linuxtools/
+ org.eclipse.linuxtools;path="gcov/org.eclipse.linuxtools.gcov.docs";com
+ mitId=d3cf822a58d47ca7c0581fc5d66e8d0576775d5a
+Bundle-License: Eclipse Public License v2.0
+
